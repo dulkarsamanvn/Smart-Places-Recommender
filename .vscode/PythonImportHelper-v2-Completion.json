@@ -1,0 +1,592 @@
+[
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Security",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Security",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "APIRouter",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Depends",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Session",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "sessionmaker",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "declarative_base",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "JSONResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "JSONResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "math",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "math",
+        "description": "math",
+        "detail": "math",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "decouple",
+        "description": "decouple",
+        "isExtraImport": true,
+        "detail": "decouple",
+        "documentation": {}
+    },
+    {
+        "label": "config",
+        "importPath": "decouple",
+        "description": "decouple",
+        "isExtraImport": true,
+        "detail": "decouple",
+        "documentation": {}
+    },
+    {
+        "label": "CryptContext",
+        "importPath": "passlib.context",
+        "description": "passlib.context",
+        "isExtraImport": true,
+        "detail": "passlib.context",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "jwt",
+        "importPath": "jose",
+        "description": "jose",
+        "isExtraImport": true,
+        "detail": "jose",
+        "documentation": {}
+    },
+    {
+        "label": "OAuth2PasswordBearer",
+        "importPath": "fastapi.security",
+        "description": "fastapi.security",
+        "isExtraImport": true,
+        "detail": "fastapi.security",
+        "documentation": {}
+    },
+    {
+        "label": "create_engine",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "Integer",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "Column",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "String",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "EmailStr",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "_Known",
+        "kind": 6,
+        "importPath": "frontend.smart_recommender.node_modules.flatted.python.flatted",
+        "description": "frontend.smart_recommender.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _Known:\n    def __init__(self):\n        self.key = []\n        self.value = []\nclass _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    keys = []\n    i = 0",
+        "detail": "frontend.smart_recommender.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "_String",
+        "kind": 6,
+        "importPath": "frontend.smart_recommender.node_modules.flatted.python.flatted",
+        "description": "frontend.smart_recommender.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    keys = []\n    i = 0\n    for _ in value:\n        keys.append(i)\n        i += 1\n    return keys",
+        "detail": "frontend.smart_recommender.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "kind": 2,
+        "importPath": "frontend.smart_recommender.node_modules.flatted.python.flatted",
+        "description": "frontend.smart_recommender.node_modules.flatted.python.flatted",
+        "peekOfCode": "def parse(value, *args, **kwargs):\n    json = _json.loads(value, *args, **kwargs)\n    wrapped = []\n    for value in json:\n        wrapped.append(_wrap(value))\n    input = []\n    for value in wrapped:\n        if isinstance(value, _String):\n            input.append(value.value)\n        else:",
+        "detail": "frontend.smart_recommender.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "frontend.smart_recommender.node_modules.flatted.python.flatted",
+        "description": "frontend.smart_recommender.node_modules.flatted.python.flatted",
+        "peekOfCode": "def stringify(value, *args, **kwargs):\n    known = _Known()\n    input = []\n    output = []\n    i = int(_index(known, input, value))\n    while i < len(input):\n        output.append(_transform(known, input, input[i]))\n        i += 1\n    return _json.dumps(output, *args, **kwargs)",
+        "detail": "frontend.smart_recommender.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "mood_list_helper",
+        "kind": 2,
+        "importPath": "smart_recommender.routers.helpers",
+        "description": "smart_recommender.routers.helpers",
+        "peekOfCode": "def mood_list_helper(\n    current_user: dict = Security(lambda token=oauth2scheme: get_current_user(token))\n) :\n    return list(MOOD_AMENITIES.keys())",
+        "detail": "smart_recommender.routers.helpers",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "smart_recommender.routers.helpers",
+        "description": "smart_recommender.routers.helpers",
+        "peekOfCode": "router = APIRouter(prefix=\"\",tags=[\"helper\"])\n@router.get(\"/mood-list-helper\",status_code=200)\ndef mood_list_helper(\n    current_user: dict = Security(lambda token=oauth2scheme: get_current_user(token))\n) :\n    return list(MOOD_AMENITIES.keys())",
+        "detail": "smart_recommender.routers.helpers",
+        "documentation": {}
+    },
+    {
+        "label": "place_recommender",
+        "kind": 2,
+        "importPath": "smart_recommender.routers.places",
+        "description": "smart_recommender.routers.places",
+        "peekOfCode": "def place_recommender(\n    payload : MoodRecommender,\n    current_user: dict = Security(lambda token=oauth2scheme: get_current_user(token))\n) :\n    mood_input = payload.mood.lower()\n    if mood_input not in MOOD_AMENITIES :\n        return {\"message\" : \"Unsupported Mood\"}\n    places = MOOD_AMENITIES[mood_input]\n    fetch_places_data = fetch_places(\n        lat = payload.lat,",
+        "detail": "smart_recommender.routers.places",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "smart_recommender.routers.places",
+        "description": "smart_recommender.routers.places",
+        "peekOfCode": "router = APIRouter(prefix=\"/place\",tags=[\"place\"])\n@router.post('/mood',status_code=200)\ndef place_recommender(\n    payload : MoodRecommender,\n    current_user: dict = Security(lambda token=oauth2scheme: get_current_user(token))\n) :\n    mood_input = payload.mood.lower()\n    if mood_input not in MOOD_AMENITIES :\n        return {\"message\" : \"Unsupported Mood\"}\n    places = MOOD_AMENITIES[mood_input]",
+        "detail": "smart_recommender.routers.places",
+        "documentation": {}
+    },
+    {
+        "label": "get_db",
+        "kind": 2,
+        "importPath": "smart_recommender.routers.user",
+        "description": "smart_recommender.routers.user",
+        "peekOfCode": "def get_db() :\n    db = session_local()\n    try :\n        yield db\n    finally :\n        db.close()\n@router.post(\"/signup\",status_code=201) \ndef signup(user:UserSignup,db :Session = Depends(get_db) ) :\n    existin_user = db.query(UserModel).filter(UserModel.email==user.email).first()\n    if existin_user:",
+        "detail": "smart_recommender.routers.user",
+        "documentation": {}
+    },
+    {
+        "label": "signup",
+        "kind": 2,
+        "importPath": "smart_recommender.routers.user",
+        "description": "smart_recommender.routers.user",
+        "peekOfCode": "def signup(user:UserSignup,db :Session = Depends(get_db) ) :\n    existin_user = db.query(UserModel).filter(UserModel.email==user.email).first()\n    if existin_user:\n        return {\"message\" : \"Email Already exists\"}\n    new_user = UserModel(\n        name = user.name,\n        email = user.email,\n        password = hash_password(user.password)\n    )\n    db.add(new_user)",
+        "detail": "smart_recommender.routers.user",
+        "documentation": {}
+    },
+    {
+        "label": "login",
+        "kind": 2,
+        "importPath": "smart_recommender.routers.user",
+        "description": "smart_recommender.routers.user",
+        "peekOfCode": "def login(user:UserLogin,db:Session=Depends(get_db)):\n    db_user = db.query(UserModel).filter(\n        UserModel.email == user.email,\n    ).first()\n    if not db_user or not verify_password(user.password,db_user.password) :\n        return JSONResponse(\n            status_code=401,\n            content={\n                \"message\" : \"Invalid Credentials\"\n            }",
+        "detail": "smart_recommender.routers.user",
+        "documentation": {}
+    },
+    {
+        "label": "router",
+        "kind": 5,
+        "importPath": "smart_recommender.routers.user",
+        "description": "smart_recommender.routers.user",
+        "peekOfCode": "router = APIRouter(prefix=\"/auth\",tags=[\"auth\"])\ndef get_db() :\n    db = session_local()\n    try :\n        yield db\n    finally :\n        db.close()\n@router.post(\"/signup\",status_code=201) \ndef signup(user:UserSignup,db :Session = Depends(get_db) ) :\n    existin_user = db.query(UserModel).filter(UserModel.email==user.email).first()",
+        "detail": "smart_recommender.routers.user",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_places",
+        "kind": 2,
+        "importPath": "smart_recommender.services.fetch_places",
+        "description": "smart_recommender.services.fetch_places",
+        "peekOfCode": "def fetch_places(\n    lat:float,\n    lon : float,\n    places : list,\n) :\n    if not places :\n        return []\n    radius : int = 3000\n    amentity_queries = \"\".join(\n        f'node[\"amenity\"=\"{a}\"](around:{radius},{lat},{lon});'",
+        "detail": "smart_recommender.services.fetch_places",
+        "documentation": {}
+    },
+    {
+        "label": "format_places_data",
+        "kind": 2,
+        "importPath": "smart_recommender.services.fetch_places",
+        "description": "smart_recommender.services.fetch_places",
+        "peekOfCode": "def format_places_data(\n    data\n) :\n    results = []\n    for raw_data in data.get(\"elements\",[]):\n        tags = raw_data.get(\"tags\",{})\n        results.append(\n            {\n                \"name\" : tags.get(\"name\"),\n                \"category\" : tags.get(\"category\"),",
+        "detail": "smart_recommender.services.fetch_places",
+        "documentation": {}
+    },
+    {
+        "label": "haversine",
+        "kind": 2,
+        "importPath": "smart_recommender.services.fetch_places",
+        "description": "smart_recommender.services.fetch_places",
+        "peekOfCode": "def haversine(lat1,lon1,lat2,lon2) :\n    R = 6371\n    dlat = math.radians(lat2 - lat1)\n    dlon = math.radians(lon2 - lon1)\n    a = (\n        math.sin(dlat / 2) ** 2\n        + math.cos(math.radians(lat1))\n        * math.cos(math.radians(lat2))\n        * math.sin(dlon / 2) ** 2\n    )",
+        "detail": "smart_recommender.services.fetch_places",
+        "documentation": {}
+    },
+    {
+        "label": "OVERPASS_URL",
+        "kind": 5,
+        "importPath": "smart_recommender.services.fetch_places",
+        "description": "smart_recommender.services.fetch_places",
+        "peekOfCode": "OVERPASS_URL = config(\"OVERPASS_URL\")\ndef fetch_places(\n    lat:float,\n    lon : float,\n    places : list,\n) :\n    if not places :\n        return []\n    radius : int = 3000\n    amentity_queries = \"\".join(",
+        "detail": "smart_recommender.services.fetch_places",
+        "documentation": {}
+    },
+    {
+        "label": "MOOD_AMENITIES",
+        "kind": 5,
+        "importPath": "smart_recommender.services.mood_mappings",
+        "description": "smart_recommender.services.mood_mappings",
+        "peekOfCode": "MOOD_AMENITIES = {\n    \"happy\" : [\"cafe\",\"restaurant\",\"mall\",\"cinema\",\"pub\",\"fast_food\",\"ice_cream\",\"nightclub\",\"theatre\"],\n    \"sad\" : [\"park\",\"beach\",\"place_of_worship\",\"garden\"],\n    \"relax\" : [\"spa\",\"garden\",\"park\",\"pub\",\"arts_centre\",\"nightclub\",\"theatre\"],\n    \"romantic\" : [\"beach\",\"cafe\",\"restaurant\",\"view_point\",\"fast_food\",\"ice_cream\"],\n    \"adventurous\": [\"camp_site\", \"hiking\", \"viewpoint\"],\n}",
+        "detail": "smart_recommender.services.mood_mappings",
+        "documentation": {}
+    },
+    {
+        "label": "hash_password",
+        "kind": 2,
+        "importPath": "smart_recommender.auth",
+        "description": "smart_recommender.auth",
+        "peekOfCode": "def hash_password(password :str) :\n    return pwd_context.hash(password)\ndef verify_password(plain : str,hashed : str) :\n    return pwd_context.verify(plain,hashed)\ndef create_access_token(data : dict,expires_delta = ACCESS_TOKEN_EXPIRE_MINUTES):\n    to_encode = data.copy()\n    expire = datetime.now() + timedelta(minutes=expires_delta)\n    to_encode.update(\n        {\n            \"exp\" : expire",
+        "detail": "smart_recommender.auth",
+        "documentation": {}
+    },
+    {
+        "label": "verify_password",
+        "kind": 2,
+        "importPath": "smart_recommender.auth",
+        "description": "smart_recommender.auth",
+        "peekOfCode": "def verify_password(plain : str,hashed : str) :\n    return pwd_context.verify(plain,hashed)\ndef create_access_token(data : dict,expires_delta = ACCESS_TOKEN_EXPIRE_MINUTES):\n    to_encode = data.copy()\n    expire = datetime.now() + timedelta(minutes=expires_delta)\n    to_encode.update(\n        {\n            \"exp\" : expire\n        }\n    )",
+        "detail": "smart_recommender.auth",
+        "documentation": {}
+    },
+    {
+        "label": "create_access_token",
+        "kind": 2,
+        "importPath": "smart_recommender.auth",
+        "description": "smart_recommender.auth",
+        "peekOfCode": "def create_access_token(data : dict,expires_delta = ACCESS_TOKEN_EXPIRE_MINUTES):\n    to_encode = data.copy()\n    expire = datetime.now() + timedelta(minutes=expires_delta)\n    to_encode.update(\n        {\n            \"exp\" : expire\n        }\n    )\n    encoded_jwt = jwt.encode(\n        to_encode,",
+        "detail": "smart_recommender.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_current_user",
+        "kind": 2,
+        "importPath": "smart_recommender.auth",
+        "description": "smart_recommender.auth",
+        "peekOfCode": "def get_current_user(token : str = Depends(oauth2scheme)) :\n    try :\n        payload = jwt.decode(token,SECRET_KEY,algorithms=[ALGORITHM])\n        email = payload.get(\"sub\")\n        if email is None :\n            raise HTTPException(\n                status_code=status.HTTP_401_UNAUTHORIZED,\n                detail=\"Invalid token\",\n                headers={\"WWW-Authenticate\": \"Bearer\"},\n            )",
+        "detail": "smart_recommender.auth",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "smart_recommender.auth",
+        "description": "smart_recommender.auth",
+        "peekOfCode": "SECRET_KEY = config(\"SECRET_KEY\")\nALGORITHM = \"HS256\"\nACCESS_TOKEN_EXPIRE_MINUTES = 30\npwd_context = CryptContext(\n    schemes=[\"argon2\"],\n    deprecated = \"auto\"\n)\ndef hash_password(password :str) :\n    return pwd_context.hash(password)\ndef verify_password(plain : str,hashed : str) :",
+        "detail": "smart_recommender.auth",
+        "documentation": {}
+    },
+    {
+        "label": "ALGORITHM",
+        "kind": 5,
+        "importPath": "smart_recommender.auth",
+        "description": "smart_recommender.auth",
+        "peekOfCode": "ALGORITHM = \"HS256\"\nACCESS_TOKEN_EXPIRE_MINUTES = 30\npwd_context = CryptContext(\n    schemes=[\"argon2\"],\n    deprecated = \"auto\"\n)\ndef hash_password(password :str) :\n    return pwd_context.hash(password)\ndef verify_password(plain : str,hashed : str) :\n    return pwd_context.verify(plain,hashed)",
+        "detail": "smart_recommender.auth",
+        "documentation": {}
+    },
+    {
+        "label": "ACCESS_TOKEN_EXPIRE_MINUTES",
+        "kind": 5,
+        "importPath": "smart_recommender.auth",
+        "description": "smart_recommender.auth",
+        "peekOfCode": "ACCESS_TOKEN_EXPIRE_MINUTES = 30\npwd_context = CryptContext(\n    schemes=[\"argon2\"],\n    deprecated = \"auto\"\n)\ndef hash_password(password :str) :\n    return pwd_context.hash(password)\ndef verify_password(plain : str,hashed : str) :\n    return pwd_context.verify(plain,hashed)\ndef create_access_token(data : dict,expires_delta = ACCESS_TOKEN_EXPIRE_MINUTES):",
+        "detail": "smart_recommender.auth",
+        "documentation": {}
+    },
+    {
+        "label": "pwd_context",
+        "kind": 5,
+        "importPath": "smart_recommender.auth",
+        "description": "smart_recommender.auth",
+        "peekOfCode": "pwd_context = CryptContext(\n    schemes=[\"argon2\"],\n    deprecated = \"auto\"\n)\ndef hash_password(password :str) :\n    return pwd_context.hash(password)\ndef verify_password(plain : str,hashed : str) :\n    return pwd_context.verify(plain,hashed)\ndef create_access_token(data : dict,expires_delta = ACCESS_TOKEN_EXPIRE_MINUTES):\n    to_encode = data.copy()",
+        "detail": "smart_recommender.auth",
+        "documentation": {}
+    },
+    {
+        "label": "oauth2scheme",
+        "kind": 5,
+        "importPath": "smart_recommender.auth",
+        "description": "smart_recommender.auth",
+        "peekOfCode": "oauth2scheme = OAuth2PasswordBearer(tokenUrl=\"/auth/login\")\ndef get_current_user(token : str = Depends(oauth2scheme)) :\n    try :\n        payload = jwt.decode(token,SECRET_KEY,algorithms=[ALGORITHM])\n        email = payload.get(\"sub\")\n        if email is None :\n            raise HTTPException(\n                status_code=status.HTTP_401_UNAUTHORIZED,\n                detail=\"Invalid token\",\n                headers={\"WWW-Authenticate\": \"Bearer\"},",
+        "detail": "smart_recommender.auth",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASE_URL",
+        "kind": 5,
+        "importPath": "smart_recommender.database",
+        "description": "smart_recommender.database",
+        "peekOfCode": "DATABASE_URL = \"sqlite:///./smart_nearby_recommender.db\"\nengine = create_engine(\n    DATABASE_URL,connect_args={\"check_same_thread\" : False}\n)\nsession_local = sessionmaker(\n    autocommit=False,\n    autoflush=False,\n    bind=engine\n)\nBase = declarative_base()",
+        "detail": "smart_recommender.database",
+        "documentation": {}
+    },
+    {
+        "label": "engine",
+        "kind": 5,
+        "importPath": "smart_recommender.database",
+        "description": "smart_recommender.database",
+        "peekOfCode": "engine = create_engine(\n    DATABASE_URL,connect_args={\"check_same_thread\" : False}\n)\nsession_local = sessionmaker(\n    autocommit=False,\n    autoflush=False,\n    bind=engine\n)\nBase = declarative_base()",
+        "detail": "smart_recommender.database",
+        "documentation": {}
+    },
+    {
+        "label": "session_local",
+        "kind": 5,
+        "importPath": "smart_recommender.database",
+        "description": "smart_recommender.database",
+        "peekOfCode": "session_local = sessionmaker(\n    autocommit=False,\n    autoflush=False,\n    bind=engine\n)\nBase = declarative_base()",
+        "detail": "smart_recommender.database",
+        "documentation": {}
+    },
+    {
+        "label": "Base",
+        "kind": 5,
+        "importPath": "smart_recommender.database",
+        "description": "smart_recommender.database",
+        "peekOfCode": "Base = declarative_base()",
+        "detail": "smart_recommender.database",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "smart_recommender.main",
+        "description": "smart_recommender.main",
+        "peekOfCode": "app = FastAPI()\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins = [\n        \"http://localhost:5173/\",\n        \"http://127.0.0.1:5173/\",\n    ],\n    allow_credentials=True,\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"],",
+        "detail": "smart_recommender.main",
+        "documentation": {}
+    },
+    {
+        "label": "UserModel",
+        "kind": 6,
+        "importPath": "smart_recommender.models",
+        "description": "smart_recommender.models",
+        "peekOfCode": "class UserModel(Base) :\n    __tablename__=\"users\"\n    id = Column(Integer,primary_key=True,index=True)\n    name = Column(String)\n    email = Column(String,unique=True,nullable=False,index=True)\n    password = Column(String,nullable=False)",
+        "detail": "smart_recommender.models",
+        "documentation": {}
+    },
+    {
+        "label": "UserSignup",
+        "kind": 6,
+        "importPath": "smart_recommender.schemas",
+        "description": "smart_recommender.schemas",
+        "peekOfCode": "class UserSignup(BaseModel) :\n    name : str\n    email :EmailStr\n    password : str = Field(min_length=8,max_length=72)\nclass UserLogin(BaseModel) :\n    email : EmailStr\n    password : str\nclass MoodRecommender(BaseModel):\n    mood : str\n    lat : float",
+        "detail": "smart_recommender.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "UserLogin",
+        "kind": 6,
+        "importPath": "smart_recommender.schemas",
+        "description": "smart_recommender.schemas",
+        "peekOfCode": "class UserLogin(BaseModel) :\n    email : EmailStr\n    password : str\nclass MoodRecommender(BaseModel):\n    mood : str\n    lat : float\n    lon : float",
+        "detail": "smart_recommender.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "MoodRecommender",
+        "kind": 6,
+        "importPath": "smart_recommender.schemas",
+        "description": "smart_recommender.schemas",
+        "peekOfCode": "class MoodRecommender(BaseModel):\n    mood : str\n    lat : float\n    lon : float",
+        "detail": "smart_recommender.schemas",
+        "documentation": {}
+    }
+]
